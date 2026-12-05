@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+    <h1>Admin Dashboard</h1>
+
+    <h2>Lost Items Reported</h2>
+    {% for item in lost_items %}
+        <p>
+            Item: {{ item.item }}<br>
+            Description: {{ item.description }}<br>
+            Contact: {{ item.contact }}<br>
+            Date: {{ item.date }}
+        </p>
+        <hr>
+    {% else %}
+        <p>No lost items reported.</p>
+    {% endfor %}
+
+    <h2>Found Items Reported</h2>
+    {% for item in found_items %}
+        <p>
+            Item: {{ item.item }}<br>
+            Description: {{ item.description }}<br>
+            Contact: {{ item.contact }}<br>
+            Date: {{ item.date }}
+        </p>
+        <hr>
+    {% else %}
+        <p>No found items reported.</p>
+    {% endfor %}
+</body>
+</html>
